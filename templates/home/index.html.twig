@@ -1,0 +1,21 @@
+{% extends "base.html.twig" %}
+
+{% block title %}Accueil{% endblock %}
+
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{ asset("styles/home.css") }}">
+{% endblock %}
+
+{% block body %}
+<nav>
+    <div class="logo">MonApp</div>
+    <div class="nav-links">
+        <a href="/login" class="btn-login">Se connecter</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>Bienvenue</h1>
+    <p>Une application Symfony propre et moderne.</p>
+</section>
+{% endblock %}
