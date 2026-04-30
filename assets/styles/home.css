@@ -78,3 +78,23 @@ nav {
     color: rgba(255,255,255,0.6);
     max-width: 500px;
 }
+
+.btn-register {
+    padding: 0.6rem 1.4rem;
+    background: #7c6af7;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.btn-register:hover {
+    background: #6a58e0;
+}
+
+.user-email {
+    color: rgba(255,255,255,0.7);
+    font-size: 0.9rem;
+}
